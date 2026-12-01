@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machado Turismo · Galería de fotos</title>
+<meta name="description" content="Mirá y descargá las fotos de las excursiones y viajes de Machado Turismo.">
+<meta name="theme-color" content="#04101f">
+<meta name="robots" content="noindex, nofollow">   <!-- solo para quien tenga el link; sacar esta linea para que Google la muestre -->
+<link rel="icon" href="img/logo-600.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="lockup">
+    <img class="logo" src="img/logo-600.png" alt="" width="96" height="96">
+    <h1 class="marca" aria-label="Machado Turismo, galería de fotos">
+      <span class="l1">MACHADO</span>
+      <span class="l2">TURISMO<span class="tag">FOTOS</span></span>
+    </h1>
+  </div>
+  <p class="sub">Elegí tu viaje, encontrá tus fotos y descargalas.</p>
+</header>
+
+<div class="barra">
+  <div class="barra-in" id="viajes" role="tablist" aria-label="Viajes"></div>
+</div>
+
+<main>
+  <section class="estado" aria-live="polite">
+    <p id="resumen"></p>
+    <div class="acciones">
+      <button type="button" id="sel-todas" class="btn-texto" hidden>Seleccionar todas</button>
+    </div>
+  </section>
+
+  <div class="resultados" id="grilla"></div>
+  <p class="vacio" id="vacio" hidden></p>
+</main>
+
+<footer class="pie">
+  <p class="hashtag">Viajá con nosotros</p>
+  <p><a href="https://www.instagram.com/machadoturismoexcursiones/" target="_blank" rel="noopener">@machadoturismoexcursiones</a></p>
+  <p class="aviso"><a id="wa" href="https://wa.me/59898769236?text=Hola!%20Quiero%20consultar%20por%20las%20pr%C3%B3ximas%20excursiones" target="_blank" rel="noopener">Consultá las próximas excursiones por WhatsApp</a></p>
+</footer>
+
+<div class="barra-sel" id="barra-sel" hidden>
+  <span id="sel-cuenta"></span>
+  <button type="button" id="sel-limpiar" class="btn-texto">Limpiar</button>
+  <button type="button" id="sel-zip" class="btn-primario">Descargar ZIP</button>
+</div>
+
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Foto" hidden>
+  <div class="visor-top">
+    <span id="visor-pos"></span>
+    <button type="button" id="visor-cerrar" class="icono" aria-label="Cerrar">×</button>
+  </div>
+  <button type="button" id="visor-ant" class="flecha izq" aria-label="Foto anterior">‹</button>
+  <figure class="visor-foto"><img id="visor-img" alt=""></figure>
+  <button type="button" id="visor-sig" class="flecha der" aria-label="Foto siguiente">›</button>
+  <div class="visor-pie">
+    <div class="visor-botones">
+      <button type="button" id="visor-sel" class="btn-secundario">Seleccionar</button>
+      <a id="visor-dl" class="btn-primario" download>Descargar</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/zip.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
